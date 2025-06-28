@@ -1,21 +1,17 @@
 ### Maintainers
 
-- [Bob Strecansky](https://github.com/bobstrecansky), Intuit
-- [Brett McBride](https://github.com/brettmc), Deakin University
+- [OpenTelemetry PHP Maintainers](https://github.com/open-telemetry/opentelemetry-php/blob/main/CONTRIBUTING.md#maintainers)
 
 For more information about the maintainer role, see the [community repository](https://github.com/open-telemetry/community/blob/main/guides/contributor/membership.md#maintainer).
 
 ### Approvers
 
-- [Ago Allikmaa](https://github.com/agoallikmaa)
-- [Cedriz Ziel](https://github.com/cedricziel)
-- [Chris Lightfoot-Wild](https://github.com/ChrisLightfootWild)
+- [OpenTelemetry PHP Approvers](https://github.com/open-telemetry/opentelemetry-php/blob/main/CONTRIBUTING.md#approvers)
 
 For more information about the approver role, see the [community repository](https://github.com/open-telemetry/community/blob/main/guides/contributor/membership.md#approver).
 
 ### Triagers
 
+- [OpenTelemetry PHP Triagers](https://github.com/open-telemetry/opentelemetry-php/blob/main/CONTRIBUTING.md#triagers)
 
 For more information about the triager role, see the [community repository](https://github.com/open-telemetry/community/blob/main/guides/contributor/membership.md#triager).
-
-Find more information about the triager role in the [community repository](https://github.com/open-telemetry/community/blob/master/community-membership.md#triager)
